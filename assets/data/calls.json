@@ -1,0 +1,92 @@
+[
+    {
+        "id": "1",
+        "name": "Anjali",
+        "date": "2024-12-05T10:30:00",
+        "incoming": true,
+        "missed": false,
+        "img": "https://i.pravatar.cc/150?u=anjali",
+        "video": true
+    },
+    {
+        "id": "2",
+        "name": "Rohan",
+        "date": "2024-12-05T09:15:00",
+        "incoming": true,
+        "missed": true,
+        "img": "https://i.pravatar.cc/150?u=rohan",
+        "video": false
+    },
+    {
+        "id": "3",
+        "name": "Priya",
+        "date": "2024-12-04T18:45:00",
+        "incoming": false,
+        "missed": false,
+        "img": "https://i.pravatar.cc/150?u=priya",
+        "video": true
+    },
+    {
+        "id": "4",
+        "name": "Amit",
+        "date": "2024-12-04T14:20:00",
+        "incoming": true,
+        "missed": true,
+        "img": "https://i.pravatar.cc/150?u=amit",
+        "video": false
+    },
+    {
+        "id": "5",
+        "name": "Sneha",
+        "date": "2024-12-03T21:10:00",
+        "incoming": false,
+        "missed": false,
+        "img": "https://i.pravatar.cc/150?u=sneha",
+        "video": true
+    },
+    {
+        "id": "6",
+        "name": "Vikram",
+        "date": "2024-12-03T12:05:00",
+        "incoming": true,
+        "missed": false,
+        "img": "https://i.pravatar.cc/150?u=vikram",
+        "video": true
+    },
+    {
+        "id": "7",
+        "name": "Pooja",
+        "date": "2024-12-02T16:50:00",
+        "incoming": true,
+        "missed": true,
+        "img": "https://i.pravatar.cc/150?u=pooja",
+        "video": false
+    },
+    {
+        "id": "8",
+        "name": "Raj",
+        "date": "2024-12-01T11:25:00",
+        "incoming": false,
+        "missed": false,
+        "img": "https://i.pravatar.cc/150?u=raj",
+        "video": false
+    },
+    {
+        "id": "9",
+        "name": "Neha",
+        "date": "2024-11-30T20:15:00",
+        "incoming": true,
+        "missed": false,
+        "img": "https://i.pravatar.cc/150?u=neha",
+        "video": true
+    },
+    {
+        "id": "10",
+        "name": "Suresh",
+        "date": "2024-11-29T08:40:00",
+        "incoming": false,
+        "missed": true,
+        "img": "https://i.pravatar.cc/150?u=suresh",
+        "video": false
+    }
+]

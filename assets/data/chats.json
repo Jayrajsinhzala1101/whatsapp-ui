@@ -1,0 +1,92 @@
+[
+    {
+        "id": "1",
+        "from": "Rahul",
+        "date": "2024-12-05T10:30:00",
+        "img": "https://i.pravatar.cc/150?u=rahul",
+        "msg": "Kem cho? Are you coming directly to the office?",
+        "read": false,
+        "unreadCount": 2
+    },
+    {
+        "id": "2",
+        "from": "Sneha",
+        "date": "2024-12-05T09:15:00",
+        "img": "https://i.pravatar.cc/150?u=sneha",
+        "msg": "Ha, bas nikali gai chu. Will reach in 10 mins.",
+        "read": true,
+        "unreadCount": 0
+    },
+    {
+        "id": "3",
+        "from": "Amit Patel",
+        "date": "2024-12-04T18:45:00",
+        "img": "https://i.pravatar.cc/150?u=amit",
+        "msg": "Project update mokli didhu che. Check kari lejo.",
+        "read": true,
+        "unreadCount": 0
+    },
+    {
+        "id": "4",
+        "from": "Priya",
+        "date": "2024-12-04T14:20:00",
+        "img": "https://i.pravatar.cc/150?u=priya",
+        "msg": "Aje movie java nu fix che ne? Tickets book kari lau?",
+        "read": false,
+        "unreadCount": 1
+    },
+    {
+        "id": "5",
+        "from": "Family Group",
+        "date": "2024-12-03T21:10:00",
+        "img": "https://i.pravatar.cc/150?u=family",
+        "msg": "Pappa: Kaale badha ne dinner mate aavva nu che.",
+        "read": true,
+        "unreadCount": 5
+    },
+    {
+        "id": "6",
+        "from": "Vikram",
+        "date": "2024-12-03T12:05:00",
+        "img": "https://i.pravatar.cc/150?u=vikram",
+        "msg": "Su chale che? Long time no see!",
+        "read": true,
+        "unreadCount": 0
+    },
+    {
+        "id": "7",
+        "from": "Pooja",
+        "date": "2024-12-02T16:50:00",
+        "img": "https://i.pravatar.cc/150?u=pooja",
+        "msg": "Assignment complete thayu? Mane help joiye che.",
+        "read": false,
+        "unreadCount": 3
+    },
+    {
+        "id": "8",
+        "from": "Raj",
+        "date": "2024-12-01T11:25:00",
+        "img": "https://i.pravatar.cc/150?u=raj",
+        "msg": "Cricket match ma aavva no chu ke nai?",
+        "read": true,
+        "unreadCount": 0
+    },
+    {
+        "id": "9",
+        "from": "Neha",
+        "date": "2024-11-30T20:15:00",
+        "img": "https://i.pravatar.cc/150?u=neha",
+        "msg": "Happy Birthday! God bless you. Party kyaare che?",
+        "read": true,
+        "unreadCount": 0
+    },
+    {
+        "id": "10",
+        "from": "Suresh Uncle",
+        "date": "2024-11-29T08:40:00",
+        "img": "https://i.pravatar.cc/150?u=suresh",
+        "msg": "Good Morning! Jay Shree Krishna.",
+        "read": true,
+        "unreadCount": 0
+    }
+]

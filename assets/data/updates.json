@@ -1,0 +1,37 @@
+[
+    {
+        "id": "1",
+        "name": "Rohan",
+        "img": "https://i.pravatar.cc/150?u=rohan",
+        "time": "10 minutes ago",
+        "statusImg": "https://picsum.photos/seed/1/300/500"
+    },
+    {
+        "id": "2",
+        "name": "Priya",
+        "img": "https://i.pravatar.cc/150?u=priya",
+        "time": "35 minutes ago",
+        "statusImg": "https://picsum.photos/seed/2/300/500"
+    },
+    {
+        "id": "3",
+        "name": "Amit",
+        "img": "https://i.pravatar.cc/150?u=amit",
+        "time": "1 hour ago",
+        "statusImg": "https://picsum.photos/seed/3/300/500"
+    },
+    {
+        "id": "4",
+        "name": "Sneha",
+        "img": "https://i.pravatar.cc/150?u=sneha",
+        "time": "Today, 10:00 AM",
+        "statusImg": "https://picsum.photos/seed/4/300/500"
+    },
+    {
+        "id": "5",
+        "name": "Vikram",
+        "img": "https://i.pravatar.cc/150?u=vikram",
+        "time": "Yesterday",
+        "statusImg": "https://picsum.photos/seed/5/300/500"
+    }
+]

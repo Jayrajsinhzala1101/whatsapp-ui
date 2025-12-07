@@ -1,0 +1,121 @@
+[
+    {
+        "id": "1a",
+        "chatId": "1",
+        "from": 1,
+        "date": "2024-12-05T10:00:00",
+        "msg": "Hi Rahul, kem cho?"
+    },
+    {
+        "id": "1b",
+        "chatId": "1",
+        "from": 0,
+        "date": "2024-12-05T10:05:00",
+        "msg": "Majama! Bas office jau chu. Tu kya che?"
+    },
+    {
+        "id": "1c",
+        "chatId": "1",
+        "from": 1,
+        "date": "2024-12-05T10:10:00",
+        "msg": "Hu ghare chu. Aje meeting ma aavvano?"
+    },
+    {
+        "id": "1d",
+        "chatId": "1",
+        "from": 0,
+        "date": "2024-12-05T10:30:00",
+        "msg": "Kem cho? Are you coming directly to the office?"
+    },
+    {
+        "id": "2a",
+        "chatId": "2",
+        "from": 0,
+        "date": "2024-12-05T09:00:00",
+        "msg": "Late thayu aje."
+    },
+    {
+        "id": "2b",
+        "chatId": "2",
+        "from": 1,
+        "date": "2024-12-05T09:05:00",
+        "msg": "Are koi vandho nai. Take your time."
+    },
+    {
+        "id": "2c",
+        "chatId": "2",
+        "from": 0,
+        "date": "2024-12-05T09:15:00",
+        "msg": "Ha, bas nikali gai chu. Will reach in 10 mins."
+    },
+    {
+        "id": "3a",
+        "chatId": "3",
+        "from": 1,
+        "date": "2024-12-04T18:00:00",
+        "msg": "Amit, file ready che?"
+    },
+    {
+        "id": "3b",
+        "chatId": "3",
+        "from": 0,
+        "date": "2024-12-04T18:45:00",
+        "msg": "Project update mokli didhu che. Check kari lejo."
+    },
+    {
+        "id": "4a",
+        "chatId": "4",
+        "from": 0,
+        "date": "2024-12-04T14:20:00",
+        "msg": "Aje movie java nu fix che ne? Tickets book kari lau?"
+    },
+    {
+        "id": "4b",
+        "chatId": "4",
+        "from": 1,
+        "date": "2024-12-04T14:25:00",
+        "msg": "Ha, karile. 9 PM no show."
+    },
+    {
+        "id": "5a",
+        "chatId": "5",
+        "from": 0,
+        "date": "2024-12-03T21:10:00",
+        "msg": "Pappa: Kaale badha ne dinner mate aavva nu che."
+    },
+    {
+        "id": "6a",
+        "chatId": "6",
+        "from": 0,
+        "date": "2024-12-03T12:05:00",
+        "msg": "Su chale che? Long time no see!"
+    },
+    {
+        "id": "7a",
+        "chatId": "7",
+        "from": 0,
+        "date": "2024-12-02T16:50:00",
+        "msg": "Assignment complete thayu? Mane help joiye che."
+    },
+    {
+        "id": "8a",
+        "chatId": "8",
+        "from": 0,
+        "date": "2024-12-01T11:25:00",
+        "msg": "Cricket match ma aavva no chu ke nai?"
+    },
+    {
+        "id": "9a",
+        "chatId": "9",
+        "from": 0,
+        "date": "2024-11-30T20:15:00",
+        "msg": "Happy Birthday! God bless you. Party kyaare che?"
+    },
+    {
+        "id": "10a",
+        "chatId": "10",
+        "from": 0,
+        "date": "2024-11-29T08:40:00",
+        "msg": "Good Morning! Jay Shree Krishna."
+    }
+]
